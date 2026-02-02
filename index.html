@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Baati Junction | The Taste of Banaras</title>
+    
+    <meta name="description" content="Authentic Banarasi Baati Chokha cooked on coal fire. Pure Ghee. Spiritual Taste.">
+    <meta name="theme-color" content="#3E2723">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="status-bar" id="top-status-bar">
+        <div class="container flex-between">
+            <span id="live-time-status"><i class="ri-time-line"></i> Checking Status...</span>
+            <span class="delivery-badge"><i class="ri-motorbike-line"></i> IGNTU Delivery Available</span>
+        </div>
+    </div>
+
+    <header class="hero-section">
+        <div class="overlay"></div>
+        <div class="hero-content" data-aos="zoom-in" data-aos-duration="1500">
+            <div class="decorative-border">
+                <span class="sanskrit-shloka">|| अन्नं ब्रह्म रसो विष्णुः ||</span>
+                <h1>Baati Junction</h1>
+                <p class="subtitle">Authentic Banarasi Taste • Coal Fire • Pure Ghee</p>
+                
+                <div class="hero-buttons">
+                    <button onclick="scrollToMenu()" class="btn-royal">View Menu</button>
+                    <button onclick="orderGeneral()" class="btn-outline">WhatsApp Order</button>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <i class="ri-arrow-down-double-line bounce"></i>
+        </div>
+    </header>
+
+    <main class="container main-wrapper">
+        
+        <section class="features-grid">
+            <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+                <i class="ri-fire-line icon-glow"></i>
+                <h3>Dheemi Aag</h3>
+                <p>Slow cooked on coal for 45 mins.</p>
+            </div>
+            <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+                <i class="ri-drop-line icon-glow"></i>
+                <h3>Desi Ghee</h3>
+                <p>Dipped in pure homemade ghee.</p>
+            </div>
+            <div class="feature-card" data-aos="fade-up" data-aos-delay="300">
+                <i class="ri-leaf-line icon-glow"></i>
+                <h3>Mitti Ka Swad</h3>
+                <p>Eco-friendly & spiritual vibes.</p>
+            </div>
+            <div class="feature-card" data-aos="fade-up" data-aos-delay="400">
+                <i class="ri-wallet-3-line icon-glow"></i>
+                <h3>Student Price</h3>
+                <p>Best taste at pocket friendly rates.</p>
+            </div>
+        </section>
+
+        <section id="menu" class="menu-section">
+            <div class="section-title" data-aos="fade-up">
+                <h2>Royal Menu</h2>
+                <div class="divider"><i class="ri-restaurant-2-fill"></i></div>
+            </div>
+
+            <div class="menu-card" data-aos="fade-right">
+                <div class="card-ribbon">Best Seller</div>
+                <div class="card-details">
+                    <div class="card-header">
+                        <h3>Banarasi Baati Chokha</h3>
+                        <span class="price">₹30</span>
+                    </div>
+                    <p class="description">2 Pcs Coal Roasted Baati + Spicy Dhungaar Chokha + Green Chutney.</p>
+                    
+                    <div class="customization">
+                        <label>Add-ons:</label>
+                        <div class="tags">
+                            <span>🥄 Extra Ghee (+₹10)</span>
+                            <span>🥣 Extra Chutney (+₹5)</span>
+                        </div>
+                    </div>
+                    
+                    <button onclick="orderItem('Banarasi Baati Chokha', 30)" class="btn-order">
+                        <i class="ri-whatsapp-line"></i> Order Now
+                    </button>
+                </div>
+            </div>
+
+            <div class="menu-card special-card" data-aos="fade-left">
+                <div class="time-stamp"><i class="ri-moon-line"></i> 8:00 PM - 10:00 PM</div>
+                <div class="card-details">
+                    <div class="card-header">
+                        <h3>Tea Time Special</h3>
+                        <span class="price">Combo</span>
+                    </div>
+                    
+                    <ul class="combo-list">
+                        <li><span>☕ Kulhad Chai</span> <strong>₹10</strong></li>
+                        <li><span>🥘 Bihari Bhuja Chap</span> <strong>₹20</strong></li>
+                    </ul>
+                    
+                    <button onclick="orderItem('Tea Time Combo', 30)" class="btn-order dark-btn">
+                        <i class="ri-whatsapp-line"></i> Order Snacks
+                    </button>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="info-section" data-aos="zoom-in-up">
+            <div class="info-box">
+                <i class="ri-map-pin-user-fill big-icon"></i>
+                <h3>Visit Us</h3>
+                <p>Near IGNTU Main Gate, Amarkantak</p>
+                <div class="upi-box">
+                    <span>UPI: 8009228384@ibl</span>
+                    <button onclick="copyUPI()" class="copy-btn">COPY</button>
+                </div>
+                <div id="copy-feedback">Copied Successfully!</div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="brand">Baati Junction</div>
+            <p>Pure Desi. Pure Taste. Spiritual Vibe.</p>
+            <div class="socials">
+                <a href="#"><i class="ri-instagram-line"></i></a>
+                <a href="#"><i class="ri-facebook-circle-line"></i></a>
+                <a href="#"><i class="ri-whatsapp-line"></i></a>
+            </div>
+            <p class="copyright">© 2024 Baati Junction. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
